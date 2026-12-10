@@ -481,12 +481,12 @@ h3 { font-size: 17px; margin-bottom: 8px; }
   font-weight: 800;
 }
 
-.clock-panel,
-.shift-form label:nth-of-type(2),
-.shift-form label:nth-of-type(3),
+.duration-panel,
+.shift-form label:first-of-type,
+.shift-form .field-wide,
 .form-actions { grid-column: 1 / -1; }
 
-.clock-panel {
+.duration-panel {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -498,15 +498,15 @@ h3 { font-size: 17px; margin-bottom: 8px; }
   background: rgba(255,255,255,0.58);
 }
 
-.clock-panel.clock-running {
-  border-color: rgba(49, 119, 87, 0.38);
-  background: rgba(220, 241, 230, 0.48);
-}
-
-.clock-panel > div {
+.duration-panel > div {
   display: flex;
   flex-direction: column;
   gap: 7px;
+}
+
+.duration-hint {
+  color: var(--muted);
+  font-size: 12px;
 }
 
 .clock-label {
@@ -626,11 +626,11 @@ input:focus, textarea:focus {
     grid-template-columns: 1fr;
     padding: 18px 16px 22px;
   }
-  .clock-panel { align-items: stretch; flex-direction: column; }
+  .duration-panel { align-items: flex-start; flex-direction: column; }
   .clock-time { font-size: 32px; }
-  .clock-panel,
-  .shift-form label:nth-of-type(2),
-  .shift-form label:nth-of-type(3),
+  .duration-panel,
+  .shift-form label:first-of-type,
+  .shift-form .field-wide,
   .form-actions { grid-column: auto; }
   .footer { gap: 12px; flex-direction: column; }
 }
